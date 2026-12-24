@@ -139,8 +139,8 @@
     --bs-form-valid-border-color: #75b798;
     --bs-form-invalid-color: #ea868f;
     --bs-form-invalid-border-color: #ea868f;
-    --bs-btn-bg: #fd375e;
-    --bs-btn-border-color: #fd375e;
+    --bs-btn-bg: #de3053;
+    --bs-btn-border-color: #de3053;
   }
 
   [data-bs-theme=dark] {
@@ -224,8 +224,8 @@
     --bs-body-bg-rgb: 255, 255, 255;
     --bs-emphasis-color: #000;
     --bs-emphasis-color-rgb: 0, 0, 0;
-    --bs-secondary-color: rgba(130, 130, 130, 1);
-    --bs-secondary-color-rgb: 130, 130, 130;
+    --bs-secondary-color: rgb(104, 104, 104);
+    --bs-secondary-color-rgb: 104, 104, 104;
     --bs-secondary-bg: #e9ecef;
     --bs-secondary-bg-rgb: 233, 236, 239;
     --bs-tertiary-color: rgba(33, 37, 41, 0.5);
@@ -233,8 +233,8 @@
     --bs-tertiary-bg: #f8f9fa;
     --bs-tertiary-bg-rgb: 248, 249, 250;
     --bs-heading-color: inherit;
-    --bs-link-color: #0d6efd;
-    --bs-link-color-rgb: 13, 110, 253;
+    --bs-link-color: #0067ff;
+    --bs-link-color-rgb: 0, 103, 255;
     --bs-link-decoration: underline;
     --bs-link-hover-color: #0a58ca;
     --bs-link-hover-color-rgb: 10, 88, 202;
@@ -270,10 +270,10 @@
 }
 
 .btn-primary {
-    --bs-btn-bg: #fd375e;
-    --bs-btn-border-color: #fd375e;
-    --bs-btn-hover-bg: #fd375e;
-    --bs-btn-hover-border-color: #fd375e;
+    --bs-btn-bg: #de3053;
+    --bs-btn-border-color: #de3053;
+    --bs-btn-hover-bg: var(--bs-btn-bg);
+    --bs-btn-hover-border-color: var(--bs-btn-border-color);
     background-color: var(--bs-btn-bg) !important;
     border-color: var(--bs-btn-border-color);
     font-weight:bold;
